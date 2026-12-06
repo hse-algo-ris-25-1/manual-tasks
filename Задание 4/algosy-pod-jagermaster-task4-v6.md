@@ -4,11 +4,11 @@
 Вариант 6. 
 $$
 A=\begin{pmatrix}
--4 & 2 & 0 & \cdots & 0 & 0 \cr
--6 & -4 & 2 & \cdots & 0 & 0 \cr
-0 & -6 & -4 & \cdots & 0 & 0 \cr
-\vdots & \vdots & \vdots & \ddots & \vdots & \vdots \cr
-0 & 0 & 0 & \cdots & -4 & 2 \cr
+-4 & 2 & 0 & \cdots & 0 & 0 \\
+-6 & -4 & 2 & \cdots & 0 & 0 \\
+0 & -6 & -4 & \cdots & 0 & 0 \\
+\vdots & \vdots & \vdots & \ddots & \vdots & \vdots \\
+0 & 0 & 0 & \cdots & -4 & 2 \\
 0 & 0 & 0 & \cdots & -6 & -4
 \end{pmatrix}
 $$
