@@ -3,7 +3,7 @@
 
 *Матрица:*
 
-$$A_n = \begin{pmatrix} 2 & -1 & 0 & \cdots & 0 & 0 \\ 3 & 2 & -1 & \cdots & 0 & 0 \\ 0 & 3 & 2 & \cdots & 0 & 0 \\ \vdots & \vdots & \vdots & \ddots & \vdots & \vdots \\ 0 & 0 & 0 & \cdots & 2 & -1 \\ 0 & 0 & 0 & \cdots & 3 & 2 \end{pmatrix}$$
+$$A_n = \begin{pmatrix} 2 & -1 & 0 & \cdots & 0 & 0 \\\\ 3 & 2 & -1 & \cdots & 0 & 0 \\\\ 0 & 3 & 2 & \cdots & 0 & 0 \\\\ \vdots & \vdots & \vdots & \ddots & \vdots & \vdots \\\\ 0 & 0 & 0 & \cdots & 2 & -1 \\\\ 0 & 0 & 0 & \cdots & 3 & 2 \end{pmatrix}$$
 
 Порядок матрицы n = 7;
 
@@ -40,7 +40,7 @@ $X(n)=2\cdot X(n-1)+ 3 \cdot X(n-2)$
 
 $$X(1) = |2| = 2$$
 
-$$X(2) = \begin{vmatrix} 2 & -1 \\ 3 & 2 \end{vmatrix} = 2 \cdot 2 - (-1) \cdot 3 = 4 + 3 = 7$$
+$$X(2) = \begin{vmatrix} 2 & -1 \\\\ 3 & 2 \end{vmatrix} = 2 \cdot 2 - (-1) \cdot 3 = 4 + 3 = 7$$
 
 ---
 Теперь применяем метод решения рекуррентных соотношений. 
@@ -62,11 +62,14 @@ $X_n = P_1 \cdot 3^{n} + P_2 \cdot (-1)^{n}$
 2) Находим константы из начальных условий
 Подставляем n= 1 и n=2 в формулу общего решения:
 
-$$\begin{cases} X(1) = A_1 \cdot 3^1 + A_2 \cdot (-1)^1 = 3A_1 - A_2 \\ X(2) = A_1 \cdot 3^2 + A_2 \cdot (-1)^2 = 9A_1 + A_2 \end{cases}$$
+$$\begin{cases} X(1) = A_1 \cdot 3^1 + A_2 \cdot (-1)^1 = 3A_1 - A_2 \\\\
+X(2) = A_1 \cdot 3^2 + A_2 \cdot (-1)^2 = 9A_1 + A_2 \end{cases}$$
 
 Теперь, используя найденные X(1) =2 и X(2)=7 (из базовых случаев) и подставляя их, получаем систему:
 
-$$\begin{cases} 3 \cdot A_1 - A_2 = 2 \\ 9 \cdot A_1 + A_2 = 7 \end{cases}$$
+$$\begin{cases} 3 \cdot A_1 - A_2 = 2 \\\\
+9 \cdot A_1 + A_2 = 7 \end{cases}$$
+
 Складываем уравнения:
 
 12* A(1) = 9 
